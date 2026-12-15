@@ -56,7 +56,7 @@ Developed as a group project for **Software Engineering 1 & 2**, UniCom replaces
 
 - **Frontend:** React (responsive mobile-first user UI + `1440px` desktop Admin Console)
 - **Backend & Database:** Supabase (PostgreSQL with Row-Level Security, Auth, Realtime, Storage)
-- **Design System:** Maroon, White, and Gold MSEUF palette with Liquid Glass notification UI
+- **Design System:** Maroon, White MSEUF palette with Liquid Glass notification UI
 
 ---
 
