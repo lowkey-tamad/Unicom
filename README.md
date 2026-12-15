@@ -1,8 +1,32 @@
-# UniCom — University Community App
+<p align="center">
+  <img src="docs/assets/unicom-logo.png" alt="UniCom Logo" width="140" />
+</p>
 
-A centralized, verified campus community and marketplace platform built exclusively for students, employees, organizations, and administrators of **Manuel S. Enverga University Foundation (MSEUF)**.
+<h1 align="center">UniCom — University Community App</h1>
+
+<p align="center">
+  A centralized, verified campus community and marketplace platform built exclusively for students, employees, organizations, and administrators of <strong>Manuel S. Enverga University Foundation (MSEUF)</strong>.
+</p>
 
 Developed as a group project for **Software Engineering 1 & 2**, UniCom replaces fragmented social media groups, informal buy-and-sell chats, and physical bulletin boards with one trusted, university-scoped web application — supporting **UN SDG 8 (Decent Work and Economic Growth)** and **UN SDG 16 (Peace, Justice, and Strong Institutions)**.
+
+---
+
+## UI Previews
+
+### User Application (Mobile-First Responsive Web)
+
+| Login | Home Feed | Organizations | Marketplace | Community Pages |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/assets/screen-login.png" alt="Login Screen" width="160" /> | <img src="docs/assets/screen-home.png" alt="Home Feed Screen" width="160" /> | <img src="docs/assets/screen-organizations.png" alt="Organizations Screen" width="160" /> | <img src="docs/assets/screen-marketplace.png" alt="Marketplace Screen" width="160" /> | <img src="docs/assets/screen-pages.png" alt="Pages Dashboard Screen" width="160" /> |
+
+### Admin Console (Desktop Web)
+
+**Overview Dashboard**  
+<img src="docs/assets/admin-overview.png" alt="Admin Console Overview" width="800" />
+
+**Post & Activity Review (Moderation Queue)**  
+<img src="docs/assets/admin-moderation.png" alt="Admin Console Moderation Queue" width="800" />
 
 ---
 
@@ -48,6 +72,7 @@ Developed as a group project for **Software Engineering 1 & 2**, UniCom replaces
 ```text
 Unicom/
 ├── docs/
+│   ├── assets/             # Exported Figma logo & UI preview screens
 │   └── SRS_UniCom_v2.md    # Finalized Software Requirements Specification & Mermaid models
 ├── .gitignore
 └── README.md
